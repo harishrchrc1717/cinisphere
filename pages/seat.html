@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Seats – CineSphere</title>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="../index.html">Home</a>
+</header>
+
+<section class="seat-section">
+
+    <h1 class="section-title">Select Your Seats</h1>
+    <h2 id="movieTitle" style="color:white; margin-top:5px;"></h2>
+
+    <h3 style="color:white;">Showtime:</h3>
+
+    <!-- RIGHT ID — DO NOT CHANGE -->
+    <div id="showtimeRow" class="showtime-row"></div>
+
+    <!-- Simple screen bar -->
+    <div class="screen-3d">SCREEN</div>
+
+    <!-- RIGHT ID — DO NOT CHANGE -->
+    <div id="seatContainer"></div>
+
+    <!-- Summary -->
+    <div class="summary-box">
+        <p><strong>Selected Seats:</strong> <span id="selectedSeats">None</span></p>
+        <p><strong>Total Price:</strong> ₹<span id="totalPrice">0</span></p>
+        <button id="proceedPayment">Proceed to Payment</button>
+    </div>
+
+</section>
+
+<script src="../js/seat.js"></script>
+</body>
+</html>

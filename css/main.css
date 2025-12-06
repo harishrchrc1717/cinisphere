@@ -1,0 +1,410 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #000;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    background: #111;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: flex-end;
+    border-bottom: 2px solid #ffcc00;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.navbar a:hover {
+    color: #ffcc00;
+}
+
+/* HOME HERO */
+.home-hero {
+    height: 100vh;
+    background: url("../images/ban2.jpg") center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 20px;
+}
+
+.home-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 1;
+}
+
+.home-hero * {
+    z-index: 2;
+}
+
+.title {
+    font-size: 60px;
+    font-weight: 900;
+    color: white;
+}
+
+.title span {
+    color: #ffcc00;
+    text-shadow: 0 0 15px #ffcc00;
+}
+
+.subtitle {
+    color: #ccc;
+    font-size: 20px;
+    margin: 15px 0 30px;
+}
+
+/* BUTTONS */
+.btn {
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn.yellow {
+    background: #ffcc00;
+    color: black;
+}
+
+.btn.white {
+    background: white;
+    color: black;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #ffcc00;
+}
+
+/* FORM SECTION */
+.form-section {
+    width: 450px;
+    margin: 70px auto;
+    background: #111;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #ffcc00;
+    text-align: center;
+}
+
+.form-section h1 {
+    color: #ffcc00;
+    text-shadow: 0 0 10px #ffcc00;
+}
+
+.form-section input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 6px;
+    background: #222;
+    color: white;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #ffcc00;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    box-shadow: 0 0 15px #ffcc00;
+}
+
+.form-section a {
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+/* MOVIES PAGE GRID */
+.movie-grid {
+    width: 90%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.movie-card-grid {
+    background: #111;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #ffcc00;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.movie-card-grid:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ffcc00;
+}
+
+.movie-poster {
+    width: 100%;
+    height: 320px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.movie-card-grid h3 {
+    color: #ffcc00;
+}
+
+.book-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #ffcc00;
+    color: black;
+    border-radius: 8px;
+}
+
+.book-btn:hover {
+    box-shadow: 0 0 15px #ffcc00;
+}
+
+/* SHOWTIME BUTTONS */
+.showtime-row {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.showtime-btn {
+    padding: 12px 25px;
+    background: #222;
+    color: white;
+    border: 2px solid #ffcc00;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.showtime-btn:hover,
+.showtime-btn.active {
+    background: #ffcc00;
+    color: black;
+    box-shadow: 0 0 12px #ffcc00;
+}
+
+/* SCREEN */
+.screen-3d {
+    width: 60%;
+    margin: auto;
+    height: 25px;
+    border-radius: 0 0 40px 40px;
+    background: linear-gradient(#eee, #bbb);
+}
+
+/* SEAT SECTION */
+.seat-group {
+    width: 80%;
+    margin: 20px auto;
+    background: #111;
+    padding: 20px;
+    border: 2px solid #ffcc00;
+    border-radius: 12px;
+}
+
+.row-label {
+    color: white;
+    width: 20px;
+}
+
+.seat-row {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.seat {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+}
+
+/* Executive */
+.seat.blue { background: #1e90ff; }
+
+/* Premium */
+.seat.yellow { background: #ffcc00; }
+
+/* Booked */
+.seat.booked {
+    background: #a30000 !important;
+    color: white;
+    cursor: not-allowed;
+}
+
+/* Selected */
+.seat.selected {
+    background: #00cc66 !important;
+    color: white;
+}
+
+/* SUMMARY */
+.summary-box {
+    background: #111;
+    border: 2px solid #ffcc00;
+    padding: 20px;
+    border-radius: 12px;
+    display: inline-block;
+    margin-top: 25px;
+}
+
+/* PAYMENT PAGE */
+.payment-section {
+    width: 380px;
+    margin: 60px auto;
+    padding: 25px;
+    background: #111;
+    border: 2px solid #ffcc00;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.payment-box input,
+.payment-box select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    background: #222;
+    border: 1px solid #555;
+    color: white;
+    border-radius: 6px;
+}
+
+/* FIX – Theatre & Payment Pages Small Center Box */
+
+.theatre-section,
+.payment-section {
+    width: 420px;
+    margin: 60px auto;
+    padding: 25px 30px;
+    background: #111;
+    border: 2px solid #ffcc00;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* Theatre buttons */
+.theatre-btn {
+    width: 100%;
+    background: #ffcc00;
+    color: black;
+    border: none;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.theatre-btn:hover {
+    box-shadow: 0 0 12px #ffcc00;
+}
+
+/* Payment Method Buttons */
+.payment-box button {
+    width: 100%;
+    background: #ffcc00;
+    color: black;
+    border: none;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.payment-box button:hover {
+    box-shadow: 0 0 12px #ffcc00;
+}
+
+/* Hide the full-width ugly yellow bars */
+.payment-option {
+    width: 100%;
+    background: #111 !important;
+    border: 2px solid #ffcc00 !important;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 8px 0;
+}
+
+/* THEATRE SELECTION BOX */
+.theatre-section {
+    width: 420px;
+    margin: 60px auto;
+    background: #111;
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid #ffcc00;
+    text-align: center;
+}
+
+.theatre-card {
+    background: #111;
+    border: 2px solid #ffcc00;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 15px 0;
+    text-align: center;
+}
+
+.theatre-card h2 {
+    color: #ffcc00;
+    margin-bottom: 12px;
+}
+
+/* BUTTON SAME STYLE AS BOOK NOW */
+.theatre-btn {
+    background: #ffcc00;
+    color: black;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.theatre-btn:hover {
+    box-shadow: 0 0 12px #ffcc00;
+}

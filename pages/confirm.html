@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmation – CineSphere</title>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="../index.html">Home</a>
+</header>
+
+<section class="confirm-section">
+
+    <h1 style="color:red;">Booking Confirmed!</h1>
+
+    <div class="ticket-box">
+        <h2 id="movieTitle"></h2>
+
+        <p><strong>Showtime:</strong> <span id="showtime"></span></p>
+        <p><strong>Seats:</strong> <span id="seats"></span></p>
+        <p><strong>Total Price:</strong> ₹<span id="total"></span></p>
+
+        <h3>Your QR Code</h3>
+        <canvas id="qrCanvas"></canvas>
+    </div>
+
+    <button id="printTicket">Print / Download Ticket</button>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/qrious@4.0.2/dist/qrious.min.js"></script>
+<script src="../js/confirm.js"></script>
+
+</body>
+</html>

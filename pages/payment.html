@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment – CineSphere</title>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="../index.html">Home</a>
+</header>
+
+<section class="payment-section">
+
+    <h1 style="margin-bottom:20px;">Payment Method</h1>
+
+    <div class="payment-box">
+
+        <button id="upiBtn">UPI</button>
+        <button id="cardBtn">Card</button>
+        <button id="bankBtn">Net Banking</button>
+
+        <!-- UPI BOX -->
+        <div id="upiBox" class="payment-content">
+            <h3>UPI Payment</h3>
+            <input type="text" id="upiId" placeholder="example@upi">
+            <button id="upiPay">Pay Now</button>
+        </div>
+
+        <!-- CARD BOX -->
+        <div id="cardBox" class="payment-content">
+            <h3>Card Payment</h3>
+            <input type="text" id="cardNumber" placeholder="Card Number">
+            <input type="text" id="cardMM" placeholder="MM/YY">
+            <input type="text" id="cardCVV" placeholder="CVV">
+            <button id="cardPay">Pay Now</button>
+        </div>
+
+        <!-- BANK BOX -->
+        <div id="bankBox" class="payment-content">
+            <h3>Select Bank</h3>
+            <select id="bankSelect">
+                <option value="">-- Select Bank --</option>
+                <option>SBI</option>
+                <option>HDFC</option>
+                <option>ICICI</option>
+                <option>Kotak</option>
+                <option>Axis</option>
+            </select>
+            <button id="bankContinue">Continue</button>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="../js/payment.js"></script>
+
+</body>
+</html>
